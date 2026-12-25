@@ -1,0 +1,33 @@
+# Conference Paper – Smart Energy Monitoring Prototype
+
+## Overview
+This folder contains the conference research paper associated with the Smart Energy Monitoring Prototype.
+
+The paper presents the design and implementation of an ESP32-based smart energy monitoring system for measuring electrical parameters and monitoring household appliance energy consumption.
+
+## Research Highlights
+- Real-time voltage and current measurement.
+- Electrical power calculation.
+- Energy consumption monitoring.
+- Electricity cost estimation.
+- ESP32-based embedded implementation.
+- Blynk IoT dashboard integration.
+- Household appliance-level energy monitoring.
+
+## Technologies Used
+- ESP32 Microcontroller
+- ACS712 Current Sensor
+- ZMPT101B Voltage Sensor
+- Arduino IDE
+- Blynk IoT Platform
+
+## Research Paper
+The complete conference paper is available in this folder in PDF format.
+
+**File:** Conference_Paper.pdf
+
+## Project Title
+Smart Energy Monitoring System for Household Appliances
+
+---
+This research work demonstrates the integration of embedded systems, electrical sensing, and IoT-based monitoring for smart energy management.
