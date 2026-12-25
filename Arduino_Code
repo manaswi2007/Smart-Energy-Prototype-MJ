@@ -1,0 +1,41 @@
+#define BLYNK_TEMPLATE_ID "TMPL3q0_MBUXm"
+#define BLYNK_TEMPLATE_NAME "Smart Energy Monitoring"
+#define BLYNK_AUTH_TOKEN "f3p2EyFlvEIfF9aNImQ1siwVPz1Qjwmh"
+
+#define BLYNK_PRINT Serial
+
+#include <WiFi.h>
+#include <WiFiClient.h>
+#include <BlynkSimpleEsp32.h>
+
+char ssid[] = "IQOO Z9 5G";
+char pass[] = "Jampani123";
+
+BlynkTimer timer;
+
+void sendTestData() {
+
+  Blynk.virtualWrite(V0, 230.0);  // Voltage
+  Blynk.virtualWrite(V1, 0.25);   // Current
+  Blynk.virtualWrite(V2, 57.5);   // Power
+  Blynk.virtualWrite(V3, 1.2);    // Energy
+  Blynk.virtualWrite(V4, 5.5);    // Cost
+
+  Serial.println("Test data sent to Blynk!");
+}
+
+void setup() {
+
+  Serial.begin(115200);
+
+  Blynk.begin(BLYNK_AUTH_TOKEN, ssid, pass);
+
+  Serial.println("Connected to Blynk!");
+
+  timer.setInterval(2000L, sendTestData);
+}
+
+void loop() {
+  Blynk.run();
+  timer.run();
+}
